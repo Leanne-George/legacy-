@@ -1,0 +1,49 @@
+.portfolio-page {
+  min-height: 100vh;
+ background-image: url("../assets/about-bg.jpeg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #e8dfc8;
+  display: flex;
+  align-items: center;
+}
+
+.portfolio-content {
+  max-width: 900px;
+  padding: 4rem;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.portfolio-content h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 3rem;
+  letter-spacing: 1px;
+  margin-bottom: 1.5rem;
+}
+
+.portfolio-content h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 1.8rem;
+  margin-top: 3rem;
+  margin-bottom: 1rem;
+}
+
+.portfolio-content p,
+.portfolio-content li {
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #ddd2b4;
+}
+
+.portfolio-content ul {
+  margin-left: 1.5rem;
+}
+
+.portfolio-content input[type="file"] {
+  margin-top: 1rem;
+  font-family: "Inter", sans-serif;
+  color: #ddd2b4;
+}
